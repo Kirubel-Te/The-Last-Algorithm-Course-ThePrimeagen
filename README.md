@@ -6,7 +6,6 @@ A small TypeScript project for practicing core data structures and algorithms fr
 
 - Search algorithms (Linear Search, Binary Search)
 - Sorting (Bubble Sort)
-- Math/problem-solving examples (Binary Square Root, Two Crystal Balls)
 - Data structures (Linked List, Linked Node)
 
 
