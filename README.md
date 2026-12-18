@@ -18,6 +18,3 @@ A small TypeScript project for practicing core data structures and algorithms fr
 3. Run compiled output (if your scripts support it):
    `npm start`
 
-## Goal
-
-Keep each algorithm simple, readable, and easy to test while learning DSA fundamentals.
